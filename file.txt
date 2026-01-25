@@ -1,3 +1,4 @@
 Hey Buddy
 How are u
 all good!! 
+Going to work on devops part .especially with kubernates
