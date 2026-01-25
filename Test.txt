@@ -1,4 +1,0 @@
-Hello ladlo
-my name is madhav bhosda
-git add .
-git commit -m "Comment"
