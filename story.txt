@@ -1,3 +1,2 @@
 Hi There
-welcome to Dev-a and Dev-b
-Here is the end file
+welcome to Dev-a
